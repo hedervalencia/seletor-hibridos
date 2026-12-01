@@ -1,0 +1,58 @@
+SELETOR DE HÍBRIDOS - aplicativo instalável
+===========================================
+
+O que é
+  O mesmo aplicativo do link, em formato instalável (PWA). Depois de instalado ele
+  tem ícone próprio, abre em tela cheia e funciona sem internet.
+  Não é um arquivo .apk nem está na App Store ou na Play Store: instala-se direto
+  do navegador, no celular e no computador.
+
+O que tem nesta pasta (tudo precisa ficar junto, no mesmo endereço)
+  index.html, manifest.webmanifest, sw.js e a pasta icons
+
+1) COLOCAR NO AR (uma vez só; o celular só instala a partir de um endereço https)
+
+  Opção A - GitHub Pages (grátis para repositório público)
+    1. Em github.com, clique em New repository. Nome: seletor-hibridos.
+       Marque Public e crie o repositório.
+    2. Na página do repositório, clique em "uploading an existing file" e arraste
+       TODOS os arquivos desta pasta (index.html, manifest.webmanifest, sw.js e a
+       pasta icons). Clique em Commit changes.
+    3. Vá em Settings > Pages. Em "Build and deployment", escolha
+       "Deploy from a branch", branch main, pasta / (root), e clique em Save.
+    4. Em 1 ou 2 minutos o endereço aparece no topo da mesma tela:
+       https://SEU-USUARIO.github.io/seletor-hibridos/
+
+  Opção B - Netlify Drop
+    1. Acesse app.netlify.com/drop e arraste a pasta inteira.
+    2. Entre ou crie uma conta gratuita para guardar o site (sem isso ele fica
+       protegido por uma senha temporária).
+    3. Confirme que o site está público (conforme o plano, o Netlify pode deixá-lo
+       privado até você liberar).
+
+2) INSTALAR
+  Android (Chrome): abra o endereço. Toque em "Instalar" no aviso do topo da página
+    ou, no menu (três pontos), em "Instalar aplicativo" / "Adicionar à tela inicial".
+  iPhone ou iPad (Safari): abra o endereço, toque em Compartilhar e depois em
+    "Adicionar à Tela de Início".
+  Computador (Chrome ou Edge): clique no ícone de instalar na barra de endereço ou
+    em "Instalar" no aviso do topo da página.
+
+3) USAR SEM INTERNET
+  Abra o aplicativo uma vez com internet. Depois disso ele abre sem sinal (campo,
+  estufa). As medições salvas ficam NESTE aparelho: limpar os dados do navegador
+  apaga tudo. Use "Baixar CSV" para guardar uma cópia.
+
+4) ATUALIZAR
+  Suba os arquivos novos por cima dos antigos (mesmos nomes). O aplicativo se
+  atualiza na próxima abertura com internet.
+
+5) LIMITES
+  - Ditado do nome por voz: depende do navegador (Chrome e Edge; no Safari, em parte).
+    O navegador transcreve a voz e pode enviar o áudio ao serviço dele. Onde não
+    funcionar, digite o nome ou use o microfone do teclado do celular.
+  - As medidas por foto são estimativas da área projetada (o que aparece na imagem).
+    Confira a detecção e corrija com um toque quando necessário.
+  - Os cálculos rodam no aparelho; nenhum dado digitado é enviado a servidor.
+  - Os híbridos do exemplo "Metade dos dados da tese" aparecem com códigos H001,
+    H002... (a chave com os códigos reais não está no aplicativo).

@@ -1,0 +1,65 @@
+{
+  "id": "./",
+  "name": "Seletor de Híbridos",
+  "short_name": "Híbridos",
+  "description": "Escolha de híbridos de morangueiro em blocos aumentados (Smith–Hazel, Mulamba–Mock, genótipo-ideótipo, Dunnett) e medição de frutos, folhas e raízes por foto.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "background_color": "#f3f6f2",
+  "theme_color": "#ffffff",
+  "categories": [
+    "education",
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Medir por foto",
+      "short_name": "Foto",
+      "url": "./#foto",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Ver resultados",
+      "short_name": "Resultados",
+      "url": "./#resultados",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
